@@ -1,0 +1,162 @@
+export const theme = {
+  colors: {
+    primary: '#6B9B7C', // Sage Green
+    primaryDark: '#5A8A6B',
+    primaryLight: '#8FAF98',
+    secondary: '#4A4A4A', // Charcoal
+    secondaryLight: '#6B6B6B',
+    background: '#FAFAF7', // Off-White
+    surface: '#FFFFFF',
+    surfaceVariant: '#F5F5F2',
+    textPrimary: '#1A1A1A',
+    textSecondary: '#7A7A7A',
+    textTertiary: '#A0A0A0',
+    border: '#E8E8E5',
+    divider: '#F0F0ED',
+    success: '#4CAF50',
+    warning: '#FF9800',
+    error: '#F44336',
+    overlay: 'rgba(26, 26, 26, 0.5)',
+  },
+  typography: {
+    displayLarge: {
+      fontSize: 32,
+      fontWeight: 700 as const,
+      lineHeight: 40,
+      letterSpacing: 0,
+    },
+    displayMedium: {
+      fontSize: 28,
+      fontWeight: 700 as const,
+      lineHeight: 36,
+      letterSpacing: 0,
+    },
+    displaySmall: {
+      fontSize: 24,
+      fontWeight: 700 as const,
+      lineHeight: 32,
+      letterSpacing: 0,
+    },
+    headlineLarge: {
+      fontSize: 22,
+      fontWeight: 600 as const,
+      lineHeight: 28,
+      letterSpacing: 0,
+    },
+    headlineMedium: {
+      fontSize: 20,
+      fontWeight: 600 as const,
+      lineHeight: 26,
+      letterSpacing: 0,
+    },
+    headlineSmall: {
+      fontSize: 18,
+      fontWeight: 600 as const,
+      lineHeight: 24,
+      letterSpacing: 0,
+    },
+    titleLarge: {
+      fontSize: 18,
+      fontWeight: 600 as const,
+      lineHeight: 24,
+      letterSpacing: 0.15,
+    },
+    titleMedium: {
+      fontSize: 16,
+      fontWeight: 600 as const,
+      lineHeight: 22,
+      letterSpacing: 0.1,
+    },
+    titleSmall: {
+      fontSize: 14,
+      fontWeight: 600 as const,
+      lineHeight: 20,
+      letterSpacing: 0.1,
+    },
+    bodyLarge: {
+      fontSize: 16,
+      fontWeight: 400 as const,
+      lineHeight: 24,
+      letterSpacing: 0.5,
+    },
+    bodyMedium: {
+      fontSize: 14,
+      fontWeight: 400 as const,
+      lineHeight: 20,
+      letterSpacing: 0.25,
+    },
+    bodySmall: {
+      fontSize: 12,
+      fontWeight: 400 as const,
+      lineHeight: 16,
+      letterSpacing: 0.4,
+    },
+    labelLarge: {
+      fontSize: 14,
+      fontWeight: 600 as const,
+      lineHeight: 20,
+      letterSpacing: 0.1,
+    },
+    labelMedium: {
+      fontSize: 12,
+      fontWeight: 600 as const,
+      lineHeight: 16,
+      letterSpacing: 0.5,
+    },
+    labelSmall: {
+      fontSize: 11,
+      fontWeight: 600 as const,
+      lineHeight: 16,
+      letterSpacing: 0.5,
+    },
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 24,
+    xxl: 32,
+  },
+  radius: {
+    xs: 4,
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 24,
+    xxl: 28,
+    full: 9999,
+  },
+  elevation: {
+    none: {
+      shadowColor: 'transparent',
+      shadowOffset: { width: 0, height: 0 },
+      shadowOpacity: 0,
+      shadowRadius: 0,
+      elevation: 0,
+    },
+    sm: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 1 },
+      shadowOpacity: 0.1,
+      shadowRadius: 2,
+      elevation: 2,
+    },
+    md: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 2 },
+      shadowOpacity: 0.12,
+      shadowRadius: 4,
+      elevation: 4,
+    },
+    lg: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 4 },
+      shadowOpacity: 0.15,
+      shadowRadius: 8,
+      elevation: 8,
+    },
+  },
+};
+
+export type Theme = typeof theme;
